@@ -6,7 +6,7 @@ import DarkModeIcon from "../DarkModeIcon";
 
 export default function MenuDesktop() {
   const router = useRouter();
-  const links = ["About", "Blog", "Projects", "Contact", "AMA"];
+  const links = ["About", "Projects", "Contact"];
 
   return (
     <>
