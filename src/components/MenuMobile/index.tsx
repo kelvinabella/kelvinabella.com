@@ -8,7 +8,7 @@ import { useScrollDisabler, mobileHeight } from "~/helpers/index";
 import { MenuMobileContainer, LinkWrapper, HamburgerWrapper } from "./style";
 
 export default function MenuMobile() {
-  const items = ["About", "Blog", "Projects", "Contact", "AMA"];
+  const items = ["About", "Projects", "Contact"];
   const [isActive, setIsActive] = useState(false);
 
   const springs = useTrail(items.length, {
