@@ -1,8 +1,8 @@
 {
   "name": "Kelvin Abella",
   "short_name": "Kelvs",
-  "theme_color": "#2b87d0",
-  "background_color": "#2196f3",
+  "theme_color": "#fafafa",
+  "background_color": "#fafafa",
   "display": "standalone",
   "orientation": "portrait",
   "Scope": "/",

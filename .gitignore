@@ -28,3 +28,16 @@ yarn-error.log*
 .env.development.local
 .env.test.local
 .env.production.local
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# claude code / impeccable local state
+.impeccable/review/
+.impeccable/config.local.json
+.impeccable/reference/
+docs-preview/
+
+# impeccable design skill: reinstall with `npx impeccable install`
+.claude/
